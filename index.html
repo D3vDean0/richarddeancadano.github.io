@@ -1,34 +1,109 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Developer Portfolio</title>
-    <style>
-        :root { --bg: #0d1117; --card: #161b22; --text: #c9d1d9; --accent: #58a6ff; --border: #30363d; }
-        body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; margin: 0; padding: 2rem; }
-        max-w { max-width: 800px; margin: 0 auto; display: block; }
-        header { border-bottom: 1px solid var(--border); padding-bottom: 2rem; margin-bottom: 2rem; }
-        h1 { margin: 0 0 0.5rem 0; color: #fff; }
-        .tag { background: #21262d; border: 1px solid var(--border); padding: 0.2rem 0.6rem; border-radius: 6px; font-size: 0.85rem; display: inline-block; margin: 0.2rem; }
-        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-        @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
-        .card { background: var(--card); border: 1px solid var(--border); padding: 1.5rem; border-radius: 6px; }
-        .card h3 { margin: 0 0 0.5rem 0; color: #fff; }
-        a { color: var(--accent); text-decoration: none; font-size: 0.9rem; }
-        a:hover { text-decoration: underline; }
-        .links { margin-top: 1rem; display: flex; gap: 1rem; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Richard Dean Cadano | Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:100px 20px;
+}
+
+h1{
+    font-size:3rem;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 24px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    margin:10px 0;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+}
+</style>
 </head>
+
 <body>
-    <max-w>
-        <header>
-            <h1>Your Name</h1>
-            <p style="font-size: 1.2rem; margin: 0 0 1rem 0;">Full-Stack Software Engineer</p>
-            <div>
-                <span class="tag">TypeScript</span><span class="tag">React</span>
-                <span class="tag">Node.js</span><span class="tag">PostgreSQL</span>
-                <span class="tag">Docker</span>
-            </div>
-            <div class="links">
-                <a href="
+
+<header>
+    <h1>Richard Dean Cadano</h1>
+    <p>Professional Portfolio</p>
+    <a class="btn" href="#projects">View Projects</a>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            Welcome to my portfolio website. Showcase your skills,
+            experience, achievements, and projects here.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">GitHub</div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Project One</h3>
+        <p>Description of your project.</p>
+    </div>
+
+    <div class="card">
+        <h3>Project Two</h3>
+        <p>Description of your project.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: your-email@example.com</p>
+        <p>GitHub: github.com/yourusername</p>
+        <p>LinkedIn: linkedin.com/in/yourprofile</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Richard Dean Cadano
+</footer>
+
+</body>
+</html>
