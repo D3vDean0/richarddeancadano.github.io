@@ -258,7 +258,7 @@ dialog::backdrop{background:#0c0c0e66;backdrop-filter:blur(6px)}
       <div><dt>Role</dt><dd>BC &amp; LS Retail Developer</dd></div>
       <div><dt>Company</dt><dd>Performance Advantage Systems International</dd></div>
       <div><dt>Focus</dt><dd>Extensions &amp; customizations</dd></div>
-      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/search/results/all/?keywords=Richard%20Dean%20Abad%20Cadano">Richard Dean Abad Cadano ↗</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/richard-dean-abad-cadano-273ba1161/">Richard Dean Abad Cadano ↗</a></dd></div>
       <div><dt>GitHub</dt><dd><a href="https://github.com/D3vDean0">D3vDean0 ↗</a></dd></div>
     </dl>
   </div>
@@ -293,7 +293,7 @@ dialog::backdrop{background:#0c0c0e66;backdrop-filter:blur(6px)}
       <h2>Let's build <em>something</em> together.</h2>
       <p class="sub">Have a role, a project or just a question? My inbox is always open.</p>
       <div class="copy"><code id="mail">hello@example.com</code><button class="btn ultra" id="copyMail" type="button">Copy email</button></div>
-      <div class="socials"><a href="https://github.com/D3vDean0">GitHub ↗</a><a href="https://www.linkedin.com/search/results/all/?keywords=Richard%20Dean%20Abad%20Cadano">LinkedIn ↗</a><a href="mailto:hello@example.com">Email ↗</a></div>
+      <div class="socials"><a href="https://github.com/D3vDean0">GitHub ↗</a><a href="https://www.linkedin.com/in/richard-dean-abad-cadano-273ba1161/">LinkedIn ↗</a><a href="mailto:hello@example.com">Email ↗</a></div>
     </div>
     <form id="cf" novalidate>
       <label for="cn">Your name<input id="cn" name="name" autocomplete="name" required></label>
@@ -405,7 +405,7 @@ cf.addEventListener('submit',e=>{e.preventDefault();
   copyText(`From: ${n} <${em}>\n\n${m}`,'Copied. Paste it into an email to hello@example.com.',$('msg'));
 });
 
-const cmds=[['About','Section','#about'],['Experience','Section','#work'],['Projects','Section','#projects'],['Skills','Section','#skills'],['Hobbies','Section','#hobbies'],['Contact','Section','#contact'],['GitHub profile','Link','https://github.com/D3vDean0'],['Copy email','Action','copy'],['Back to top','Section','#top']];
+const cmds=[['About','Section','#about'],['Experience','Section','#work'],['Projects','Section','#projects'],['Skills','Section','#skills'],['Hobbies','Section','#hobbies'],['Contact','Section','#contact'],['GitHub profile','Link','https://github.com/D3vDean0'],['LinkedIn profile','Link','https://www.linkedin.com/in/richard-dean-abad-cadano-273ba1161/'],['Copy email','Action','copy'],['Back to top','Section','#top']];
 const dlg=$('pal'),q=$('q'),ul=$('cmds');let sel=0,shown=cmds;
 const draw=()=>{const v=q.value.toLowerCase();shown=cmds.filter(c=>c[0].toLowerCase().includes(v));sel=Math.min(sel,Math.max(shown.length-1,0));
   ul.innerHTML=shown.length?shown.map((c,i)=>`<li><button type="button" data-i="${i}" class="${i===sel?'act':''}" role="option" aria-selected="${i===sel}">${esc(c[0])}<small>${esc(c[1])}</small></button></li>`).join(''):'<li style="padding:14px;color:var(--mute)">No matches</li>';};
